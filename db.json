@@ -1,0 +1,103 @@
+{
+  "campanhas": [
+    {
+      "id": 1,
+      "nome": "Verão em Forma 2026",
+      "cliente": "Rebellion Academia",
+      "plataforma": "Meta Ads",
+      "orcamentoDiario": 120,
+      "dataInicio": "2026-01-05",
+      "status": "ativa",
+      "valorGasto": 3240,
+      "leadsGerados": 142
+    },
+    {
+      "id": 2,
+      "nome": "Aula Experimental - Pilates",
+      "cliente": "Studio Vida Pilates",
+      "plataforma": "Meta Ads",
+      "orcamentoDiario": 80,
+      "dataInicio": "2026-02-10",
+      "status": "ativa",
+      "valorGasto": 1800,
+      "leadsGerados": 95
+    },
+    {
+      "id": 3,
+      "nome": "Matrículas Janeiro",
+      "cliente": "CrossFit Ponta Grossa",
+      "plataforma": "Google Ads",
+      "orcamentoDiario": 150,
+      "dataInicio": "2025-12-28",
+      "status": "encerrada",
+      "valorGasto": 4500,
+      "leadsGerados": 210
+    },
+    {
+      "id": 4,
+      "nome": "Remarketing Visitantes do Site",
+      "cliente": "Rebellion Academia",
+      "plataforma": "Google Ads",
+      "orcamentoDiario": 45,
+      "dataInicio": "2026-03-01",
+      "status": "ativa",
+      "valorGasto": 890,
+      "leadsGerados": 38
+    },
+    {
+      "id": 5,
+      "nome": "Desafio 30 Dias",
+      "cliente": "Academia Iron Body",
+      "plataforma": "TikTok Ads",
+      "orcamentoDiario": 90,
+      "dataInicio": "2026-02-20",
+      "status": "pausada",
+      "valorGasto": 1100,
+      "leadsGerados": 52
+    },
+    {
+      "id": 6,
+      "nome": "Plano Anual - Black Friday",
+      "cliente": "Studio Vida Pilates",
+      "plataforma": "Meta Ads",
+      "orcamentoDiario": 200,
+      "dataInicio": "2025-11-15",
+      "status": "encerrada",
+      "valorGasto": 6800,
+      "leadsGerados": 245
+    },
+    {
+      "id": 7,
+      "nome": "Captação de Leads B2B",
+      "cliente": "Mega South Seguros",
+      "plataforma": "LinkedIn Ads",
+      "orcamentoDiario": 70,
+      "dataInicio": "2026-03-18",
+      "status": "ativa",
+      "valorGasto": 640,
+      "leadsGerados": 12
+    },
+    {
+      "id": 8,
+      "nome": "Reativação de Alunos Inativos",
+      "cliente": "Academia Iron Body",
+      "plataforma": "Meta Ads",
+      "orcamentoDiario": 60,
+      "dataInicio": "2026-01-22",
+      "status": "pausada",
+      "valorGasto": 720,
+      "leadsGerados": 31
+    },
+    {
+      "id": 9,
+      "nome": "Open House - Unidade Centro",
+      "cliente": "CrossFit Ponta Grossa",
+      "plataforma": "Meta Ads",
+      "orcamentoDiario": 110,
+      "dataInicio": "2026-04-02",
+      "status": "ativa",
+      "valorGasto": 450,
+      "leadsGerados": 0
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "campanhas-marketing",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Aplicação React para cadastro, listagem e dashboard de campanhas de marketing, consumindo uma API REST mock (json-server).",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "api": "json-server --watch db.json --port 3001",
+    "start": "concurrently -n API,WEB -c magenta,cyan \"npm:api\" \"npm:dev\"",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "lucide-react": "^0.469.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.0",
+    "json-server": "^0.17.4",
+    "vite": "^5.4.11"
+  }
+}
